@@ -1,0 +1,12 @@
+{
+  "name": "luauparse",
+  "version": "1.0.1",
+  "description": "lua parser with Blastbrean's (https://github.com/Blastbrean/Lycoris-Rewrite/blob/main/luaparse.js) implementation of continue ",
+  "license": "ISC",
+  "author": "Blastbrean",
+  "type": "commonjs",
+  "main": "luauparse.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
